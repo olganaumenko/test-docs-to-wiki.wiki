@@ -28,7 +28,7 @@
 * [Fine-tune test generation](clion-fine-tune)
 * [Get use of test results](clion-get-use-of-results)
 
-## [GitHub Action](github-action)
+## [GitHub Action](GitHub-action)
 
 ## Supported syntax
 
