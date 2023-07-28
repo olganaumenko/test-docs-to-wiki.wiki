@@ -1,7 +1,6 @@
 # Welcome to UnitTestBot C/C++ Wiki!
 
-
-TESTTEST - 3
+TEST 4
 
 Generate ready-to-use test cases for your C/C++ code and feel free to contribute.
 
